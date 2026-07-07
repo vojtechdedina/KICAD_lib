@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ZXTR2012P5-13
+D Diodes Inc ZXTR2012P5-13, Single Linear Voltage Regulator, 50mA 13.2 V, +/-10%, 3-Pin PowerDI 5
+K
+F https://www.diodes.com//assets/Datasheets/ZXTR2012P5.pdf
+$ENDCMP
+#
+#End Doc Library

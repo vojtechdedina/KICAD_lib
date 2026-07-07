@@ -1,0 +1,167 @@
+(footprint "EDL_RF_COIL_8x4"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "SMD rectangular pad as test Point, square 4.0mm side length")
+	(tags "test point SMD pad rectangle square")
+	(property "Reference" "TP4"
+		(at -0.2 -3.9 0)
+		(layer "F.SilkS")
+		(uuid "d7be7324-66c2-45a9-b906-a531e12149dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RF_COIL_A"
+		(at 0 3.1 0)
+		(layer "F.Fab")
+		(uuid "8bcf00b1-5f7e-4042-a975-c67cd9428cd9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "TestPoint:TestPoint_Pad_4.0x4.0mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00216bde-a88c-41ea-9fde-5fcc00ea18ca")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "608de6f1-07a8-4150-adea-792463e84824")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "test point"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a3c0968-c6dd-402c-994f-ee8006d3c0aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files)
+	(fp_line
+		(start -4.2 -2.4)
+		(end 4.2 -2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8b5b1fb4-3bc7-4801-b578-7d5913b2fa48")
+	)
+	(fp_line
+		(start -4.2 2.4)
+		(end -4.2 -2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7e8f3d32-f479-44f0-9a7c-cdc1d35955e5")
+	)
+	(fp_line
+		(start 4.2 -2.4)
+		(end 4.2 2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85c5f87a-4e1d-48fc-b7e2-7873cf87474b")
+	)
+	(fp_line
+		(start 4.2 2.4)
+		(end -4.2 2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e1c30630-a8c5-4163-8f0b-29bd31c55575")
+	)
+	(fp_line
+		(start -4.3 -2.5)
+		(end -4.3 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8c60b880-070e-4e01-8034-99d181b2c52d")
+	)
+	(fp_line
+		(start -4.3 -2.5)
+		(end 4.3 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a4ad87de-3182-459e-b7e1-84efecebf03a")
+	)
+	(fp_line
+		(start 4.3 2.5)
+		(end -4.3 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a8f2849e-72e7-4697-926b-0c0df1291aa3")
+	)
+	(fp_line
+		(start 4.3 2.5)
+		(end 4.3 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5f756722-a5d2-407d-aaf4-cf4acb9ab795")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.3 -4.2 0)
+		(layer "F.Fab")
+		(uuid "65ffcc6d-56cf-416b-9c07-e1f4e498a7d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 8 4.5)
+		(layers "F.Cu" "F.Mask")
+		(uuid "26f29443-675a-461b-a98f-881bda860b13")
+	)
+)

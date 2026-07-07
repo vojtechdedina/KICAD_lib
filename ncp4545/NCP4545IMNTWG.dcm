@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NCP4545IMNTWG
+D ON Semiconductor NCP4545IMNTWG, 1-Channel Load Switch IC, Controlled Load Switch, 3  5.5V, 1.98W 18-Pin, QFN
+K
+F http://www.onsemi.com/pub/Collateral/NCP4545-D.PDF
+$ENDCMP
+#
+#End Doc Library

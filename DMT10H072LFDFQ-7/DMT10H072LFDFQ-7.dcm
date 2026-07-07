@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DMT10H072LFDFQ-7
+D N-Channel 100 V 4A (Ta) 1.8W (Ta) Surface Mount U-DFN2020-6 (Type F)
+K
+F https://www.diodes.com/assets/Datasheets/DMT10H072LFDFQ.pdf
+$ENDCMP
+#
+#End Doc Library

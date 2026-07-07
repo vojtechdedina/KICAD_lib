@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ISL55110IVZ-T
+D The ISL55110 is a dual high-speed MOSFET driver intended for applications requiring accurate pulse generation and buffering. Target applications include ultrasound, CCD imaging, piezoelectric distance sensing, and clock generation circuits. With a wide output voltage range and low ON-resistance, these devices can drive a variety of resistive and capacitive loads with fast rise and fall times, allowing high-speed operation with low skew, as required in large CCD array imaging applications. The ISL55110 is co
+K
+F https://www.renesas.com/en-us/www/doc/datasheet/isl55110-11.pdf
+$ENDCMP
+#
+#End Doc Library

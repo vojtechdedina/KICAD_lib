@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TMUX1308PWR
+D Analog Multiplexer Single 8:1 Automotive 16-Pin TSSOP T/R
+K
+F https://www.arrow.com/en/products/tmux1308pwr/texas-instruments
+$ENDCMP
+#
+#End Doc Library

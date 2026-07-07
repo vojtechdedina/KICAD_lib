@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "xkb-altium-import")(type "KiCad")(uri "${KIPRJMOD}/xkb-altium-import.kicad_sym")(options "")(descr ""))
+  (lib (name "XKB-DC-044F-5A-2.5")(type "KiCad")(uri "${KICAD_LIB}/XKB_DC-044F-5A-2.5/xkb/XKB-DC-044F-5A-2.5.kicad_sym")(options "")(descr ""))
+)

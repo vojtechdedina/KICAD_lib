@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ZXTR2012K-13
+D Diodes Inc ZXTR2012K-13, Single Linear Voltage Regulator, 60mA 12 V, +/-10%, 3-Pin TO-252
+K
+F https://www.diodes.com/assets/Datasheets/ZXTR2012K.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,300 @@
+(footprint "MRF422"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 7.8 4.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "00f826d4-55da-43ff-b878-aa93ae99ba61")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MRF422"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "62335811-e658-4105-b84b-426ed04e9bcc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0.032653 0.078832 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ff2d9c3-2ce9-4f7c-a669-aeb19c1ac58f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0.032653 0.078832 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8e637cd-da11-48f0-a959-fa9ceee8684f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0.032653 0.078832 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a44ae95-3cb6-4b56-ae6f-59c75261ec0a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center 3.6 13.6)
+		(end 3.960555 13.6)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "09c028e9-c0a1-4cf1-9a8a-cf8cb102b2d7")
+	)
+	(fp_line
+		(start -6.075327 1.578123)
+		(end -8.90752 4.410316)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6f46c049-6ccd-4fa9-82c7-885da756aa04")
+	)
+	(fp_line
+		(start -4.410321 8.907515)
+		(end -1.578127 6.075321)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "1ba3795b-304e-4ddb-9a09-8fe1164237c9")
+	)
+	(fp_line
+		(start 4.110315 -8.60752)
+		(end 1.278122 -5.775327)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5aaee3b4-6b6b-4419-af77-efe3cf7da2eb")
+	)
+	(fp_line
+		(start 5.775321 -1.278127)
+		(end 8.607515 -4.110321)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "3085b7d8-7565-4401-b701-3fff08c3d35c")
+	)
+	(fp_arc
+		(start -6.075327 1.578123)
+		(mid -4.459819 -4.159818)
+		(end 1.278122 -5.775327)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "1aaca39d-7d7e-4ac1-aa4b-01428cad8003")
+	)
+	(fp_arc
+		(start -4.410321 8.907515)
+		(mid -8.907521 8.907516)
+		(end -8.90752 4.410316)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "205df9fc-9dd2-43b5-8737-1a04230ad892")
+	)
+	(fp_arc
+		(start 4.110315 -8.60752)
+		(mid 8.607515 -8.60752)
+		(end 8.607515 -4.110321)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "3d2af17d-ce87-4b91-9042-4429690b4052")
+	)
+	(fp_arc
+		(start 5.775321 -1.278127)
+		(mid 4.159813 4.459813)
+		(end -1.578127 6.075321)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "3e45c6a6-a422-462b-a06c-496d01644c41")
+	)
+	(fp_line
+		(start -6.026053 1.452404)
+		(end -8.906393 4.332746)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4e0206af-bef5-47f6-be29-2cf7594fc6d9")
+	)
+	(fp_line
+		(start -4.332742 8.906398)
+		(end -1.452401 6.026057)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "01ea2dcc-2e28-4474-bb5e-51262c4fa35d")
+	)
+	(fp_line
+		(start 4.332746 -8.906393)
+		(end 1.452405 -6.026052)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1cdaac18-4f57-4244-8044-a2e71ba6a4e1")
+	)
+	(fp_line
+		(start 6.026056 -1.452402)
+		(end 8.906397 -4.332741)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "61e9e84d-9e28-4636-9590-574252e760b9")
+	)
+	(fp_arc
+		(start -6.026053 1.452404)
+		(mid -4.38308 -4.383081)
+		(end 1.452405 -6.026052)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9254e229-e978-4490-8b98-2b7fcb9b133b")
+	)
+	(fp_arc
+		(start -4.332742 8.906398)
+		(mid -8.906394 8.906398)
+		(end -8.906393 4.332746)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9a41be7e-19fa-49aa-9d6f-4a12e7d8050e")
+	)
+	(fp_arc
+		(start 4.332746 -8.906393)
+		(mid 8.906397 -8.906392)
+		(end 8.906397 -4.332741)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "021328e6-b730-47ba-8add-ad53704ea3d4")
+	)
+	(fp_arc
+		(start 6.026056 -1.452402)
+		(mid 4.383085 4.383083)
+		(end -1.452401 6.026057)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "277c096d-13ce-49b3-abbe-bc87e5145f5d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.111485 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "07ab1412-8013-4325-9ea1-67e6e1d81759")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 9)
+		(size 6.2 8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "432f2021-a074-4488-abd9-006794e1b87a")
+	)
+	(pad "2" smd rect
+		(at 0 -9)
+		(size 6.2 8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "3947bd71-adc6-47b9-8a73-33c35be30c10")
+	)
+	(pad "3" smd rect
+		(at -9 0 90)
+		(size 6.2 8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "7ec9884d-1a00-48b4-9071-92deb5b3cf87")
+	)
+	(pad "3" smd rect
+		(at 9 0 90)
+		(size 6.2 8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b137f138-2f20-469c-8d95-6c70c15ae341")
+	)
+	(group ""
+		(uuid "5263adcd-3d1f-4df2-a953-e766a2ddb3c4")
+		(members "1aaca39d-7d7e-4ac1-aa4b-01428cad8003" "1ba3795b-304e-4ddb-9a09-8fe1164237c9"
+			"205df9fc-9dd2-43b5-8737-1a04230ad892" "3085b7d8-7565-4401-b701-3fff08c3d35c"
+			"3d2af17d-ce87-4b91-9042-4429690b4052" "3e45c6a6-a422-462b-a06c-496d01644c41"
+			"5aaee3b4-6b6b-4419-af77-efe3cf7da2eb" "6f46c049-6ccd-4fa9-82c7-885da756aa04"
+		)
+	)
+	(group ""
+		(uuid "ae663721-ad56-41e0-b175-e14e9987bcd6")
+		(members "01ea2dcc-2e28-4474-bb5e-51262c4fa35d" "021328e6-b730-47ba-8add-ad53704ea3d4"
+			"1cdaac18-4f57-4244-8044-a2e71ba6a4e1" "277c096d-13ce-49b3-abbe-bc87e5145f5d"
+			"4e0206af-bef5-47f6-be29-2cf7594fc6d9" "61e9e84d-9e28-4636-9590-574252e760b9"
+			"9254e229-e978-4490-8b98-2b7fcb9b133b" "9a41be7e-19fa-49aa-9d6f-4a12e7d8050e"
+		)
+	)
+)
