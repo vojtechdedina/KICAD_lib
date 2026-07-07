@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--/927416/272653/2.49/16/4/Connector/-->
+<quadcept_library>
+  <setting unit="mil" />
+  <textstyle name="Default" height="47.244094488189" strokewidth="7.8740157480315" charwidth="47.244094488189" />
+  <textstyle name="Dimension" height="19.6850393700787" strokewidth="0" charwidth="19.6850393700787" />
+  <textstyle name="H127W0635TH00762" height="50" strokewidth="3" charwidth="25" />
+  <textstyle name="H15W15TH02" height="59.0551181102362" strokewidth="7.8740157480315" charwidth="59.0551181102362" />
+  <padstyle name="c152.4_h98" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="38.582677165354">
+    <padshape layer="TOP" shape="round" width="59.999999999999" height="59.999999999999" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="67.874015748031" height="67.874015748031" />
+    <padshape layer="INNER" shape="round" width="59.999999999999" height="59.999999999999" />
+    <padshape layer="BOTTOM" shape="round" width="59.999999999999" height="59.999999999999" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="67.874015748031" height="67.874015748031" />
+  </padstyle>
+  <padstyle name="c181.2_h120.8" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="47.55905511811">
+    <padshape layer="TOP" shape="round" width="71.338582677164" height="71.338582677164" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="79.212598425196" height="79.212598425196" />
+    <padshape layer="INNER" shape="round" width="71.338582677164" height="71.338582677164" />
+    <padshape layer="BOTTOM" shape="round" width="71.338582677164" height="71.338582677164" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="79.212598425196" height="79.212598425196" />
+  </padstyle>
+  <padstyle name="c252_h168" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="66.141732283464">
+    <padshape layer="TOP" shape="round" width="99.212598425196" height="99.212598425196" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="107.08661417323" height="107.08661417323" />
+    <padshape layer="INNER" shape="round" width="99.212598425196" height="99.212598425196" />
+    <padshape layer="BOTTOM" shape="round" width="99.212598425196" height="99.212598425196" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="107.08661417323" height="107.08661417323" />
+  </padstyle>
+  <padstyle name="c166.5_h333" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="131.10236220472">
+    <padshape layer="TOP" shape="round" width="65.551181102361" height="65.551181102361" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="73.425196850393" height="73.425196850393" />
+    <padshape layer="INNER" shape="round" width="65.551181102361" height="65.551181102361" />
+    <padshape layer="BOTTOM" shape="round" width="65.551181102361" height="65.551181102361" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="round" width="73.425196850393" height="73.425196850393" />
+  </padstyle>
+  <footprint name="JD00001NL" originx="0" originy="0" pickpointx="0" pickpointy="0">
+    <pcbpin number="1" name="P1" style="c152.4_h98" originx="0" originy="0" rotation="90" />
+    <pcbpin number="2" name="P2" style="c152.4_h98" originx="49.999999999999" originy="-99.999999999999" rotation="90" />
+    <pcbpin number="3" name="P3" style="c152.4_h98" originx="99.999999999999" originy="0" rotation="90" />
+    <pcbpin number="4" name="P4" style="c152.4_h98" originx="150" originy="-99.999999999999" rotation="90" />
+    <pcbpin number="5" name="P5" style="c152.4_h98" originx="200" originy="0" rotation="90" />
+    <pcbpin number="6" name="P6" style="c152.4_h98" originx="250" originy="-99.999999999999" rotation="90" />
+    <pcbpin number="7" name="P7" style="c152.4_h98" originx="300" originy="0" rotation="90" />
+    <pcbpin number="8" name="P8" style="c152.4_h98" originx="350" originy="-99.999999999999" rotation="90" />
+    <pcbpin number="9" name="P9" style="c152.4_h98" originx="400" originy="0" rotation="90" />
+    <pcbpin number="10" name="P10" style="c152.4_h98" originx="449.99999999999" originy="-99.999999999999" rotation="90" />
+    <pcbpin number="11" name="P11" style="c181.2_h120.8" originx="-36.614173228346" originy="-509.84251968503" rotation="90" />
+    <pcbpin number="12" name="P12" style="c181.2_h120.8" originx="63.779527559054" originy="-509.84251968503" rotation="90" />
+    <pcbpin number="13" name="P13" style="c181.2_h120.8" originx="386.61417322834" originy="-509.84251968503" rotation="90" />
+    <pcbpin number="14" name="P14" style="c181.2_h120.8" originx="486.61417322834" originy="-509.84251968503" rotation="90" />
+    <pcbpin number="15" name="MH1" style="c252_h168" originx="-84.251968503936" originy="-229.92125984252" rotation="90" />
+    <pcbpin number="16" name="MH2" style="c252_h168" originx="534.25196850393" originy="-229.92125984252" rotation="90" />
+    <pcbpin number="17" name="MH3" style="c166.5_h333" originx="449.99999999999" originy="-350" rotation="90" />
+    <pcbpin number="18" name="MH4" style="c166.5_h333" originx="0" originy="-350" rotation="90" />
+    <line layer="TOP_ASSEMBLY" originx="-88.188976377952" originy="67.322834645668" endx="537.79527559054" endy="67.322834645668" width="7.8740157480314" />
+    <line layer="TOP_ASSEMBLY" originx="537.79527559054" originy="67.322834645668" endx="537.79527559054" endy="-773.22834645668" width="7.8740157480314" />
+    <line layer="TOP_ASSEMBLY" originx="537.79527559054" originy="-773.22834645668" endx="-88.188976377952" endy="-773.22834645668" width="7.8740157480314" />
+    <line layer="TOP_ASSEMBLY" originx="-88.188976377952" originy="-773.22834645668" endx="-88.188976377952" endy="67.322834645668" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="-561.02362204724" endx="-88.188976377952" endy="-561.02362204724" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="-561.02362204724" endx="-88.188976377952" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="-773.22834645668" endx="-88.188976377952" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="-773.22834645668" endx="-88.188976377952" endy="-561.02362204724" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="-773.22834645668" endx="537.79527559054" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="537.79527559054" originy="-773.22834645668" endx="537.79527559054" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="537.79527559054" originy="-773.22834645668" endx="-88.188976377952" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="-773.22834645668" endx="-88.188976377952" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="537.79527559054" originy="-773.22834645668" endx="537.79527559054" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="537.79527559054" originy="-773.22834645668" endx="537.79527559054" endy="-561.02362204724" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="537.79527559054" originy="-561.02362204724" endx="537.79527559054" endy="-561.02362204724" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="537.79527559054" originy="-561.02362204724" endx="537.79527559054" endy="-773.22834645668" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="-173.22834645669" originy="106.69291338583" endx="623.22834645669" endy="106.69291338583" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="623.22834645669" originy="106.69291338583" endx="623.22834645669" endy="-812.59842519684" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="623.22834645669" originy="-812.59842519684" endx="-173.22834645669" endy="-812.59842519684" width="3.9370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="-173.22834645669" originy="-812.59842519684" endx="-173.22834645669" endy="106.69291338583" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="-147.63779527559" endx="-88.188976377952" endy="67.322834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-88.188976377952" originy="67.322834645668" endx="537.79527559054" endy="67.322834645668" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="537.79527559054" originy="67.322834645668" endx="537.79527559054" endy="-157.48031496063" width="3.9370078740157" />
+  </footprint>
+  <symbol name="JD0-0001NL" originx="0" originy="0">
+    <line originx="200" originy="100" endx="800" endy="100" width="0" />
+    <line originx="800" originy="-800" endx="800" endy="100" width="0" />
+    <line originx="800" originy="-800" endx="200" endy="-800" width="0" />
+    <line originx="200" originy="100" endx="200" endy="-800" width="0" />
+    <sympin number="1" originx="200" originy="0" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="0" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P1" />
+      <text name="pindes" originx="140" originy="20" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P1" />
+    </sympin>
+    <sympin number="2" originx="200" originy="-100" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-100" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P2" />
+      <text name="pindes" originx="140" originy="-80" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P2" />
+    </sympin>
+    <sympin number="3" originx="200" originy="-200" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P3" />
+      <text name="pindes" originx="140" originy="-180" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P3" />
+    </sympin>
+    <sympin number="4" originx="200" originy="-300" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-300" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P4" />
+      <text name="pindes" originx="140" originy="-280" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P4" />
+    </sympin>
+    <sympin number="5" originx="200" originy="-400" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-400" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P5" />
+      <text name="pindes" originx="140" originy="-380" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P5" />
+    </sympin>
+    <sympin number="6" originx="200" originy="-500" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-500" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P6" />
+      <text name="pindes" originx="140" originy="-480" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P6" />
+    </sympin>
+    <sympin number="7" originx="200" originy="-600" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-600" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P7" />
+      <text name="pindes" originx="140" originy="-580" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P7" />
+    </sympin>
+    <sympin number="8" originx="200" originy="-700" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-700" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P8" />
+      <text name="pindes" originx="140" originy="-680" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="P8" />
+    </sympin>
+    <sympin number="9" originx="800" originy="0" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="0" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P9" />
+      <text name="pindes" originx="860" originy="20" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="P9" />
+    </sympin>
+    <sympin number="10" originx="800" originy="-100" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="-100" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P10" />
+      <text name="pindes" originx="860" originy="-80" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="P10" />
+    </sympin>
+    <sympin number="11" originx="800" originy="-200" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="-200" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P11" />
+      <text name="pindes" originx="860" originy="-180" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="P11" />
+    </sympin>
+    <sympin number="12" originx="800" originy="-300" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="-300" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P12" />
+      <text name="pindes" originx="860" originy="-280" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="P12" />
+    </sympin>
+    <sympin number="13" originx="800" originy="-400" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="-400" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P13" />
+      <text name="pindes" originx="860" originy="-380" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="P13" />
+    </sympin>
+    <sympin number="14" originx="800" originy="-500" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="-500" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P14" />
+      <text name="pindes" originx="860" originy="-480" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="P14" />
+    </sympin>
+    <sympin number="15" originx="800" originy="-600" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="-600" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="MH1" />
+      <text name="pindes" originx="860" originy="-580" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="MH1" />
+    </sympin>
+    <sympin number="16" originx="800" originy="-700" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="770" originy="-700" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="MH2" />
+      <text name="pindes" originx="860" originy="-680" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="MH2" />
+    </sympin>
+  </symbol>
+  <component name="JD0-0001NL" designatorprefix="J" height="536.61417322834" footprint="JD00001NL">
+    <comppin designator="P1" sympin="1" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P1" />
+    <comppin designator="P2" sympin="2" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P2" />
+    <comppin designator="P3" sympin="3" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P3" />
+    <comppin designator="P4" sympin="4" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P4" />
+    <comppin designator="P5" sympin="5" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P5" />
+    <comppin designator="P6" sympin="6" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P6" />
+    <comppin designator="P7" sympin="7" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P7" />
+    <comppin designator="P8" sympin="8" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P8" />
+    <comppin designator="P9" sympin="9" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P9" />
+    <comppin designator="P10" sympin="10" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P10" />
+    <comppin designator="P11" sympin="11" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P11" />
+    <comppin designator="P12" sympin="12" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P12" />
+    <comppin designator="P13" sympin="13" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P13" />
+    <comppin designator="P14" sympin="14" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P14" />
+    <comppin designator="MH1" sympin="15" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="MH1" />
+    <comppin designator="MH2" sympin="16" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="MH2" />
+    <attached_symbol gate="1" name="JD0-0001NL" />
+    <pinmap designator="P1" footprintpin="1" />
+    <pinmap designator="P2" footprintpin="2" />
+    <pinmap designator="P3" footprintpin="3" />
+    <pinmap designator="P4" footprintpin="4" />
+    <pinmap designator="P5" footprintpin="5" />
+    <pinmap designator="P6" footprintpin="6" />
+    <pinmap designator="P7" footprintpin="7" />
+    <pinmap designator="P8" footprintpin="8" />
+    <pinmap designator="P9" footprintpin="9" />
+    <pinmap designator="P10" footprintpin="10" />
+    <pinmap designator="P11" footprintpin="11" />
+    <pinmap designator="P12" footprintpin="12" />
+    <pinmap designator="P13" footprintpin="13" />
+    <pinmap designator="P14" footprintpin="14" />
+    <pinmap designator="MH1" footprintpin="15" />
+    <pinmap designator="MH2" footprintpin="16" />
+    <text name="Datasheet" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.mouser.com/datasheet/2/336/JD0-0001NL-957913.pdf" />
+    <text name="Description" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="Modular Connectors / Ethernet Connectors 1X4 TAB DOWN W/LED'S ETHERNET (NON PoE)" />
+    <text name="Manufacturer_Name" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="Pulse" />
+    <text name="Manufacturer_Part_Number" originx="850" originy="200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="JD0-0001NL" />
+    <text name="Mouser Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="673-JD0-0001NL" />
+    <text name="Mouser Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.mouser.co.uk/ProductDetail/Pulse-Electronics/JD0-0001NL?qs=etbJ0UTeUzNWP8ZHh5Iz%2Fg%3D%3D" />
+    <text name="Arrow Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="JD0-0001NL" />
+    <text name="Arrow Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.arrow.com/en/products/jd0-0001nl/pulse-electronics-corporation" />
+  </component>
+</quadcept_library>

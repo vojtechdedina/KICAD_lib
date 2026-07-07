@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DMG7430LFG-7
+D Diodes Inc DMG7430LFG-7 N-channel MOSFET Transistor, 10.5 A, 30 V, 8-Pin POWERDI3333
+K
+F https://componentsearchengine.com/Datasheets/1/DMG7430LFG-7.pdf
+$ENDCMP
+#
+#End Doc Library

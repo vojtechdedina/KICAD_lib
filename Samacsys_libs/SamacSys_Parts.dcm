@@ -1,0 +1,21 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NE555DR
+D Single Precision Timer
+K
+F http://www.ti.com/lit/ds/symlink/ne555.pdf
+$ENDCMP
+#
+$CMP 204-212ST
+D DIP Switches / SIP Switches 2 switch sections DPST
+K
+F https://www.ctscorp.com/wp-content/uploads/204.pdf
+$ENDCMP
+#
+$CMP BRD1167C-TL
+D Motor / Motion / Ignition Controllers & Drivers 600V N-Ch FredFET 11.5A 1.33A 400w
+K
+F https://componentsearchengine.com/Datasheets/2/BRD1167C-TL.pdf
+$ENDCMP
+#
+#End Doc Library

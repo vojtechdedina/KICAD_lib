@@ -1,0 +1,9 @@
+Manufacturer=Pulse
+PartNumber=JD0-0001NL
+PartCategory=Connector
+PackageCategory=Other
+PinCount=16
+Version=1.5
+Released=2019-11-05 16:30:41
+Downloaded=2021-11-23 12:52:02
+3D=Y

@@ -1,0 +1,7 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPS3711
+F http://www.ti.com/lit/ds/symlink/tps3711.pdf
+$ENDCMP
+#
+#End Doc Library

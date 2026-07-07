@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MAX1978ETM+
+D Temperature Contr. for Peltier TQFN48EP Maxim MAX1978ETM+ Temperature Sensor 48-Pin TQFN, -40 ??? +85 degC
+K
+F https://datasheets.maximintegrated.com/en/ds/MAX1978-MAX1979.pdf
+$ENDCMP
+#
+#End Doc Library

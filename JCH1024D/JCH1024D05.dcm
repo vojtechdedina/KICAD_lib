@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP JCH1024D05
+D XP Power Through Hole 10W Isolated DC-DC Converter, Vin 18  36 V dc, I/O isolation 1.5kV dc, Vout +/-5V dc
+K
+F https://componentsearchengine.com/Datasheets/1/JCH1024D05.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BA05CC0WFP-E2
+D ROHM BA05CC0WFP-E2, LDO Regulator, 1A, 5 V, +/-1% 5-Pin, DPAK
+K
+F http://rohmfs.rohm.com/en/products/databook/datasheet/ic/power/linear_regulator/baxxdd0-e.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP IRFR5305TRPBF
+D -55V Single P-Channel HEXFET Power MOSFET in a D-Pak package
+K
+F https://www.infineon.com/dgdl/Infineon-IRFR5305-DataSheet-v01_01-EN.pdf?fileId=5546d462533600a401535632522820ff
+$ENDCMP
+#
+#End Doc Library

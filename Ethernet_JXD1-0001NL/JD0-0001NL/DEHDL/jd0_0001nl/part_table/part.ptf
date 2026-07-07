@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'JD0_0001NL'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Pulse", "JD0-0001NL" (!) = "", "JD00001NL", "Other", "673-JD0-0001NL", "https://www.mouser.co.uk/ProductDetail/Pulse-Electronics/JD0-0001NL?qs=etbJ0UTeUzNWP8ZHh5Iz%2Fg%3D%3D", "JD0-0001NL", "https://www.arrow.com/en/products/jd0-0001nl/pulse-electronics-corporation", "Modular Connectors / Ethernet Connectors 1X4 TAB DOWN W/LED'S ETHERNET (NON PoE)", "https://www.mouser.com/datasheet/2/336/JD0-0001NL-957913.pdf", "13.63 mm"
+END_PART
+
+END.

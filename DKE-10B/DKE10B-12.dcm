@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DKE10B-12
+D Isolated DC/DC Converters 18-36Vin +/-12Vout 42-420mA, 10W
+K
+F https://datasheet.datasheetarchive.com/originals/dk/DKDS-14/277609.pdf
+$ENDCMP
+#
+#End Doc Library

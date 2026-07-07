@@ -1,0 +1,8 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ST26C31B
+D CMOS quad 3-state differential line driver RS422
+F https://cz.mouser.com/ProductDetail/STMicroelectronics/ST26C31BTR?qs=sGAEpiMZZMuiiWkaIwCK2c1q%252Bpa2j971TfUL0IYhEEY%3D
+$ENDCMP
+#
+#End Doc Library

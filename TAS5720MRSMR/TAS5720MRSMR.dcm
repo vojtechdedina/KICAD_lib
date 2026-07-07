@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TAS5720MRSMR
+D Audio Amp Speaker 1-CH Mono 39.8W Class-D 32-Pin VQFN EP T/R
+K
+F https://www.ti.com/lit/gpn/tas5720m
+$ENDCMP
+#
+#End Doc Library

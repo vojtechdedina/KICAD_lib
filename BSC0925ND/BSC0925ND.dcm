@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BSC0925ND
+D MOSFET N-Ch 30V 40A TISON-8
+K
+F https://www.infineon.com/dgdl/Infineon-BSC0925ND-DS-v02_00-en.pdf?fileId=db3a304336ca04c90136cec562a24914
+$ENDCMP
+#
+#End Doc Library

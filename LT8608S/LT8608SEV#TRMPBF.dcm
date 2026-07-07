@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LT8608SEV#TRMPBF
+D Switching Voltage Regulators 42V, 1.5A Synchr step down with 3uA iq
+K
+F https://www.analog.com/media/en/technical-documentation/data-sheets/lt8608s.pdf
+$ENDCMP
+#
+#End Doc Library

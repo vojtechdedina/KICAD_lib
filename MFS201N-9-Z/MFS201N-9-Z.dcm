@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MFS201N-9-Z
+D SLIDE SWITCH, DPDT, 1A, 125VAC, TH; Contact Configuration:DPDT; Switch Operation:On-On; Switch Mounting:Through Hole; Product Range:MFS Series; Contact Current Max:1A; Contact Voltage AC Max:125V; Contact Voltage DC Max:30V RoHS Compliant: Yes
+K
+F https://www.nidec-copal-electronics.com/e/catalog/switch/mfs.pdf
+$ENDCMP
+#
+#End Doc Library

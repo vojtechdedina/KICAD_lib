@@ -1,0 +1,52 @@
+EESchema-LIBRARY Version 2.4
+#encoding utf-8
+#
+# HPI1040-rpi_design_V21-eagle-import
+#
+DEF HPI1040-rpi_design_V21-eagle-import L 0 40 Y Y 1 L N
+F0 "L" -290 60 56 H V L BNN
+F1 "HPI1040-rpi_design_V21-eagle-import" -300 -130 56 H V L BNN
+F2 "" 0 0 50 H I C CNN
+F3 "" 0 0 50 H I C CNN
+DRAW
+S -230 -30 -70 30 1 0 0 F
+X ~ 1 -300 0 100 R 0 0 1 0 B
+X ~ 2 0 0 100 L 0 0 1 0 B
+ENDDRAW
+ENDDEF
+#
+# Molex2x1_noMP-molex
+#
+DEF Molex2x1_noMP-molex P 0 40 Y Y 1 F N
+F0 "P" 150 200 60 H V C CNN
+F1 "Molex2x1_noMP-molex" 0 300 60 H V C CNN
+F2 "" 0 0 60 H V C CNN
+F3 "" 0 0 60 H V C CNN
+DRAW
+S -50 150 100 -100 0 1 0 N
+S 0 150 50 200 0 1 0 N
+X ~ 1 -150 -50 100 R 50 50 1 1 P
+X ~ 2 -150 50 100 R 50 50 1 1 P
+ENDDRAW
+ENDDEF
+#
+# Molex3x2_noMP-molex
+#
+DEF Molex3x2_noMP-molex P 0 40 Y Y 1 F N
+F0 "P" 250 -100 60 V V C CNN
+F1 "Molex3x2_noMP-molex" 250 250 60 V V C CNN
+F2 "" 0 0 60 H V C CNN
+F3 "" 0 0 60 H V C CNN
+DRAW
+S -150 100 150 -100 0 1 0 N
+S -50 100 50 150 0 1 0 N
+X ~ 1 100 -250 150 U 50 50 1 1 P
+X ~ 2 0 -250 150 U 50 50 1 1 P
+X ~ 3 -100 -250 150 U 50 50 1 1 P
+X ~ 4 100 250 150 D 50 50 1 1 P
+X ~ 5 0 250 150 D 50 50 1 1 P
+X ~ 6 -100 250 150 D 50 50 1 1 P
+ENDDRAW
+ENDDEF
+#
+#End Library

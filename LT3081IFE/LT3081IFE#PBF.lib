@@ -1,0 +1,42 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model LT3081IFE#PBF
+#/245647/272653/2.49/17/3/Integrated Circuit
+DEF LT3081IFE#PBF IC 0 30 Y Y 1 F N
+F0 "IC" 1050 300 50 H V L CNN
+F1 "LT3081IFE#PBF" 1050 200 50 H V L CNN
+F2 "SOP65P640X110-17N" 1050 100 50 H I L CNN
+F3 "http://www.linear.com/docs/43256" 1050 0 50 H I L CNN
+F4 "LINEAR TECHNOLOGY - LT3081IFE#PBF - LDO Voltage Regulator, Adjustable, 1.2V to 36V in, 1.23V drop, 0V to 34.5V/1.5A out, TSSOP-16" 1050 -100 50 H I L CNN "Description"
+F5 "1.1" 1050 -200 50 H I L CNN "Height"
+F6 "Analog Devices" 1050 -300 50 H I L CNN "Manufacturer_Name"
+F7 "LT3081IFE#PBF" 1050 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "584-LT3081IFE#PBF" 1050 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/Analog-Devices/LT3081IFEPBF?qs=hVkxg5c3xu%252Bs3%2F6C8CxtQA%3D%3D" 1050 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "LT3081IFE#PBF" 1050 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/lt3081ifepbf/analog-devices" 1050 -800 50 H I L CNN "Arrow Price/Stock"
+F12 "" 1050 -900 50 H I L CNN "Mouser Testing Part Number"
+F13 "" 1050 -1000 50 H I L CNN "Mouser Testing Price/Stock"
+DRAW
+X OUT_1 1 0 0 200 R 50 50 0 0 P
+X OUT_2 2 0 -100 200 R 50 50 0 0 P
+X OUT_3 3 0 -200 200 R 50 50 0 0 P
+X OUT_4 4 0 -300 200 R 50 50 0 0 P
+X OUT_5 5 0 -400 200 R 50 50 0 0 P
+X ILIM 6 0 -500 200 R 50 50 0 0 P
+X SET 7 0 -600 200 R 50 50 0 0 P
+X OUT_6 8 0 -700 200 R 50 50 0 0 P
+X OUT_9 17 600 -1400 200 U 50 50 0 0 P
+X OUT_8 16 1200 0 200 L 50 50 0 0 P
+X IN_4 15 1200 -100 200 L 50 50 0 0 P
+X IN_3 14 1200 -200 200 L 50 50 0 0 P
+X IN_2 13 1200 -300 200 L 50 50 0 0 P
+X IN_1 12 1200 -400 200 L 50 50 0 0 P
+X TEMP 11 1200 -500 200 L 50 50 0 0 P
+X IMON 10 1200 -600 200 L 50 50 0 0 P
+X OUT_7 9 1200 -700 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -1200 200 -1200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

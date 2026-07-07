@@ -1,0 +1,17 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LMR16010PDDAR
+D DCDC converter 4,5-60V input
+F https://cz.mouser.com/ProductDetail/Texas-Instruments/LMR16010PDDAR?qs=sGAEpiMZZMtitjHzVIkrqeWVztD2hnvXgvSJH%252BVQzAL%252BOj0S0FeT%2FQ%3D%3D
+$ENDCMP
+#
+$CMP LMR33640DDDAR
+F https://www.ti.com/lit/ds/symlink/lmr33640.pdf
+$ENDCMP
+#
+$CMP TPS54232DR
+D DC/DC regulagor 2A, 28V, 1MHz
+F http://www.ti.com/lit/ds/symlink/tps54232.pdf
+$ENDCMP
+#
+#End Doc Library

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TMCS1101A4BQDRQ1
+D TMCS1101-Q1 AEC-Q100, 1.5% Precision, Basic Isolation Hall-Effect Current Sensor With +/-600-V Working Voltage
+K
+F https://www.ti.com/lit/gpn/tmcs1101-q1
+$ENDCMP
+#
+#End Doc Library

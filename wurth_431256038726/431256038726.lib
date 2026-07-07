@@ -1,0 +1,37 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#(c) SnapEDA 2016 (snapeda.com)
+#This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA) with Design Exception 1.0
+#
+# 431256038726
+#
+DEF 431256038726 S 0 40 Y N 1 L N
+F0 "S" -49 234 50 H V L BNN
+F1 "431256038726" -141 -106 50 H V L BNN
+F2 "4312560387X6" 0 0 50 H I L BNN
+F3 "" 0 0 50 H I L BNN
+F4 "431256038726" 0 0 50 H I L BNN "PART-NUMBER"
+F5 "https://www.we-online.com/catalog/datasheet/431256038726.pdf" 0 0 50 H I L BNN "DATASHEET-URL"
+F6 "500" 0 0 50 H I L BNN "QTY"
+F7 "3.85mm" 0 0 50 H I L BNN "H"
+F8 "260g" 0 0 50 H I L BNN "OPERATION-FORCE"
+DRAW
+P 2 0 0 10 200 200 200 125 N
+P 2 0 0 10 125 125 200 125 N
+P 2 0 0 10 200 125 275 125 N
+P 2 0 0 10 150 100 250 100 N
+P 2 0 0 10 175 85 225 85 N
+P 2 0 0 10 -58 19 53 41 N
+P 2 0 0 10 -100 0 -71 0 N
+P 2 0 0 10 71 0 100 0 N
+P 2 0 0 10 -100 200 200 200 N
+C -50 0 20 0 0 10 N
+C 50 0 20 0 0 10 N
+X ~ 4 100 300 100 D 40 40 0 0 P 
+X ~ 2 -200 0 100 R 40 40 0 0 P 
+X ~ 3 200 0 100 L 40 40 0 0 P 
+X ~ 1 -200 200 100 R 40 40 0 0 P 
+ENDDRAW
+ENDDEF
+#
+# End Library

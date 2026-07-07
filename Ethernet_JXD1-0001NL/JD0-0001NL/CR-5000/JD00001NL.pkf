@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "JD00001NL"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "JD00001NL")
+        (spec "default")
+    )
+)

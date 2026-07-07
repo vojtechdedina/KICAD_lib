@@ -1,0 +1,270 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "JD0-0001NL"
+   (description "Modular Connectors / Ethernet Connectors 1X4 TAB DOWN W/LED\'S ETHERNET (NON PoE)")
+   (family "CON")
+   (package "JD00001NL")
+   (attribute "Datasheet Link" "https://www.mouser.com/datasheet/2/336/JD0-0001NL-957913.pdf")
+   (attribute "Geometry.Height" "13.63mm")
+   (attribute "Manufacturer_Name" "Pulse")
+   (attribute "Manufacturer_Part_Number" "JD0-0001NL")
+   (attribute "Mouser Part Number" "673-JD0-0001NL")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Pulse-Electronics/JD0-0001NL?qs=etbJ0UTeUzNWP8ZHh5Iz%2Fg%3D%3D")
+   (attribute "Arrow Part Number" "JD0-0001NL")
+   (attribute "Arrow Price/Stock" "https://www.arrow.com/en/products/jd0-0001nl/pulse-electronics-corporation")
+   (gate
+    (symbol "JD0-0001NL")
+    (pin "P1" P1 PS)
+    (pin "P2" P2 PS)
+    (pin "P3" P3 PS)
+    (pin "P4" P4 PS)
+    (pin "P5" P5 PS)
+    (pin "P6" P6 PS)
+    (pin "P7" P7 PS)
+    (pin "P8" P8 PS)
+    (pin "P9" P9 PS)
+    (pin "P10" P10 PS)
+    (pin "P11" P11 PS)
+    (pin "P12" P12 PS)
+    (pin "P13" P13 PS)
+    (pin "P14" P14 PS)
+    (pin "MH1" MH1 PS)
+    (pin "MH2" MH2 PS)
+   )
+  )
+  (symbol "JD0-0001NL"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 800 100) (pt 800 -800) (pt 200 -800) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -500) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -600) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -700) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 -300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 -400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 -500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 -600) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1000 -700) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "JD00001NL"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -2.24 1.71)
+      (pt 13.66 1.71)
+      (pt 13.66 -19.64)
+      (pt -2.24 -19.64)
+      (pt -2.24 1.71))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.24 -14.25)
+      (pt -2.24 -14.25)
+      (pt -2.24 -19.64)
+      (pt -2.24 -19.64)
+      (pt -2.24 -14.25))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.24 -19.64)
+      (pt 13.66 -19.64)
+      (pt 13.66 -19.64)
+      (pt -2.24 -19.64)
+      (pt -2.24 -19.64))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt 13.66 -19.64)
+      (pt 13.66 -19.64)
+      (pt 13.66 -14.25)
+      (pt 13.66 -14.25)
+      (pt 13.66 -19.64))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -4.4 2.71)
+      (pt 15.83 2.71)
+      (pt 15.83 -20.64)
+      (pt -4.4 -20.64)
+      (pt -4.4 2.71))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -2.24 -3.75)
+      (pt -2.24 1.71)
+      (pt 13.66 1.71)
+      (pt 13.66 -4))))
+   (leg P1 (pt 0.000 0.000) (padstack 0))
+   (leg P2 (pt 1.270 -2.540) (padstack 0))
+   (leg P3 (pt 2.540 0.000) (padstack 0))
+   (leg P4 (pt 3.810 -2.540) (padstack 0))
+   (leg P5 (pt 5.080 0.000) (padstack 0))
+   (leg P6 (pt 6.350 -2.540) (padstack 0))
+   (leg P7 (pt 7.620 0.000) (padstack 0))
+   (leg P8 (pt 8.890 -2.540) (padstack 0))
+   (leg P9 (pt 10.160 0.000) (padstack 0))
+   (leg P10 (pt 11.430 -2.540) (padstack 0))
+   (leg P11 (pt -0.930 -12.950) (padstack 11))
+   (leg P12 (pt 1.620 -12.950) (padstack 12))
+   (leg P13 (pt 9.820 -12.950) (padstack 13))
+   (leg P14 (pt 12.360 -12.950) (padstack 14))
+   (leg MH1 (pt -2.140 -5.840) (padstack 15))
+   (leg MH2 (pt 13.570 -5.840) (padstack 16))
+   (leg MH3 (pt 11.430 -8.890) (padstack 17))
+   (leg MH4 (pt 0.000 -8.890) (padstack 18))
+   (padstack 0
+    (hole 0.98)
+    (plated true)
+    (pad (layer TCOP) (round 1.524))
+    (pad (layer INNER) (round 1.524))
+    (pad (layer BCOP) (round 1.524))
+   )
+   (padstack 11
+    (hole 1.208)
+    (plated true)
+    (pad (layer TCOP) (round 1.812))
+    (pad (layer INNER) (round 1.812))
+    (pad (layer BCOP) (round 1.812))
+   )
+   (padstack 12
+    (hole 1.208)
+    (plated true)
+    (pad (layer TCOP) (round 1.812))
+    (pad (layer INNER) (round 1.812))
+    (pad (layer BCOP) (round 1.812))
+   )
+   (padstack 13
+    (hole 1.208)
+    (plated true)
+    (pad (layer TCOP) (round 1.812))
+    (pad (layer INNER) (round 1.812))
+    (pad (layer BCOP) (round 1.812))
+   )
+   (padstack 14
+    (hole 1.208)
+    (plated true)
+    (pad (layer TCOP) (round 1.812))
+    (pad (layer INNER) (round 1.812))
+    (pad (layer BCOP) (round 1.812))
+   )
+   (padstack 15
+    (hole 1.68)
+    (plated true)
+    (pad (layer TCOP) (round 2.520))
+    (pad (layer INNER) (round 2.520))
+    (pad (layer BCOP) (round 2.520))
+   )
+   (padstack 16
+    (hole 1.68)
+    (plated true)
+    (pad (layer TCOP) (round 2.520))
+    (pad (layer INNER) (round 2.520))
+    (pad (layer BCOP) (round 2.520))
+   )
+   (padstack 17
+    (hole 3.33)
+    (plated false)
+    (pad (layer TCOP) (round 1.665))
+    (pad (layer INNER) (round 1.665))
+    (pad (layer BCOP) (round 1.665))
+   )
+   (padstack 18
+    (hole 3.33)
+    (plated false)
+    (pad (layer TCOP) (round 1.665))
+    (pad (layer INNER) (round 1.665))
+    (pad (layer BCOP) (round 1.665))
+   )
+   (model "JD0-0001NL.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

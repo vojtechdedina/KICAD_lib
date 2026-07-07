@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BD60A00NUX-TR
+D BD60A00NUX-TR, PWM LED Driver IC, VSNO8
+K
+F http://rohmfs.rohm.com/en/products/databook/datasheet/ic/power/led_driver/bd60a00nux-e.pdf
+$ENDCMP
+#
+#End Doc Library

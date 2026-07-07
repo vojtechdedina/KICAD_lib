@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP DIO5661CD6
+D LED Lighting Drivers 37V OVP, 200mV reference, PWM Control White LED Driver
+K
+F https://eu.mouser.com/datasheet/2/802/dioo_06292016_DIO5661V0%204-1217651.pdf
+$ENDCMP
+#
+#End Doc Library

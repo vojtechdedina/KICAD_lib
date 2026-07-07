@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "JD0-0001NL"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-11-05-16:30:41)
+    (mountForm default
+        (footprintRef "JD00001NL")
+        (spec "System")
+    )
+)

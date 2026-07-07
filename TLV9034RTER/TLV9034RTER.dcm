@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TLV9034RTER
+D High-performance, quad, low-voltage, push-pull comparator
+K
+F https://www.ti.com/lit/gpn/tlv9034
+$ENDCMP
+#
+#End Doc Library

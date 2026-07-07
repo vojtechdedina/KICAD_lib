@@ -1,0 +1,333 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "VO0661T" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (id 0) (at -5.0818 13.4668 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "VO0661T" (id 1) (at -5.0838 -15.2514 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "SOIC127P610X331-8N" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "Vishay" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "VO0661T_0_0"
+      (polyline
+        (pts (xy -10.16 -12.7) (xy -10.16 -10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 -10.16) (xy -10.16 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 -2.54) (xy -10.16 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 2.54) (xy -10.16 10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 10.16) (xy -10.16 12.7)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 -12.7) (xy 10.16 -12.7)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 10.16 -12.7) (xy 10.16 -10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 10.16 -10.16) (xy 10.16 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 10.16 -2.54) (xy 10.16 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 10.16 2.54) (xy 10.16 12.7)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 10.16 12.7) (xy -10.16 12.7)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.032 -1.27) (xy 2.032 -3.81)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.032 -3.81) (xy 3.556 -3.81)) (stroke (width 0.254))
+      )
+      (arc (start 4.572 -2.794) (mid 4.2744 -3.5124) (end 3.556 -3.81)
+        (stroke (width 0.254) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts (xy 2.032 -1.27) (xy 3.556 -1.27)) (stroke (width 0.254))
+      )
+      (arc (start 4.572 -2.286) (mid 4.2744 -1.5676) (end 3.556 -1.27)
+        (stroke (width 0.254) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts (xy 4.572 -2.286) (xy 4.572 -2.54)) (stroke (width 0.254))
+      )
+      (circle (center 5.08 -2.54) (radius 0.254)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (polyline
+        (pts (xy -8.89 5.08) (xy -7.62 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 5.08) (xy -6.35 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 5.08) (xy -8.89 7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -8.89 7.62) (xy -7.62 7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 7.62) (xy -6.35 7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -6.35 7.62) (xy -7.62 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 7.62) (xy -7.62 10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 7.62) (xy -7.62 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.588 -2.54) (xy 10.16 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 10.16 -10.16) (xy -2.54 -10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -10.16) (xy -2.54 -9.144)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -8.382) (xy -2.54 -7.366)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -6.604) (xy -2.54 -5.588)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -4.826) (xy -2.54 -3.81)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -3.048) (xy -2.54 -2.032)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -1.27) (xy -2.54 -0.254)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 0.508) (xy -2.54 1.524)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 2.286) (xy -2.54 3.302)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 3.81) (xy -2.54 4.826)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 5.588) (xy -2.54 6.604)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 7.112) (xy -2.54 8.128)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -4.064) (xy -2.794 -3.81)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.794 -3.81) (xy -2.032 -3.302)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.032 -3.302) (xy -2.54 -4.064)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 -3.81) (xy -4.826 -5.842)) (stroke (width 0.254))
+      )
+      (text "2" (at -9.40477 3.0502 0)
+        (effects (font (size 1.5251 1.5251)) (justify bottom left))
+      )
+      (text "3" (at -9.66001 -2.03369 0)
+        (effects (font (size 1.52526 1.52526)) (justify bottom left))
+      )
+      (text "5" (at 7.62806 -9.66222 0)
+        (effects (font (size 1.52561 1.52561)) (justify bottom left))
+      )
+      (text "4" (at -9.6541 -9.6541 0)
+        (effects (font (size 1.52433 1.52433)) (justify bottom left))
+      )
+      (text "6" (at 7.62194 -1.77845 0)
+        (effects (font (size 1.52439 1.52439)) (justify bottom left))
+      )
+      (text "7" (at 7.62461 3.04984 0)
+        (effects (font (size 1.52492 1.52492)) (justify bottom left))
+      )
+      (text "1" (at -9.6635 10.6807 0)
+        (effects (font (size 1.52582 1.52582)) (justify bottom left))
+      )
+      (polyline
+        (pts (xy 2.032 3.81) (xy 2.032 1.27)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.032 1.27) (xy 3.556 1.27)) (stroke (width 0.254))
+      )
+      (arc (start 4.572 2.286) (mid 4.2744 1.5676) (end 3.556 1.27)
+        (stroke (width 0.254) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts (xy 2.032 3.81) (xy 3.556 3.81)) (stroke (width 0.254))
+      )
+      (arc (start 4.572 2.794) (mid 4.2744 3.5124) (end 3.556 3.81)
+        (stroke (width 0.254) (type default) (color 0 0 0 0))
+        (fill (type none))
+      )
+      (polyline
+        (pts (xy 4.572 2.794) (xy 4.572 2.54)) (stroke (width 0.254))
+      )
+      (circle (center 5.08 2.54) (radius 0.254)
+        (stroke (width 0.254)) (fill (type none))
+      )
+      (polyline
+        (pts (xy 10.16 2.54) (xy 5.334 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -6.35 -5.08) (xy -7.62 -5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -5.08) (xy -8.89 -5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -5.08) (xy -6.35 -7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -6.35 -7.62) (xy -7.62 -7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -7.62) (xy -8.89 -7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -8.89 -7.62) (xy -7.62 -5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -7.62) (xy -7.62 -10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -7.62) (xy -7.62 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 -2.54) (xy -7.62 -2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 -10.16) (xy -10.16 -10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -10.16 2.54) (xy -7.62 2.54)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -7.62 10.16) (xy -10.16 10.16)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.032 -5.08) (xy -2.286 -4.826)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.286 -4.826) (xy -1.524 -4.318)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -1.524 -4.318) (xy -2.032 -5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.032 -4.826) (xy -4.064 -6.604)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.794 5.588) (xy -2.54 5.842)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 5.842) (xy -2.032 5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.032 5.08) (xy -2.794 5.588)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 5.588) (xy -4.572 7.874)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.54 6.858) (xy -2.286 7.112)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.286 7.112) (xy -1.778 6.35)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -1.778 6.35) (xy -2.54 6.858)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy -2.286 6.858) (xy -4.064 8.89)) (stroke (width 0.254))
+      )
+      (pin passive line (at -15.24 2.54 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -2.54 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 2.54 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 15.24 -2.54 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 -10.16 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 10.16 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -15.24 -10.16 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin power_in line (at 15.24 10.16 180.0) (length 5.08)
+        (name "VCC"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

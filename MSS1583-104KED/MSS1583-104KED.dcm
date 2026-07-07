@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MSS1583-104KED
+D Fixed Inductors 100uH Shld 10% 4.8A 103mOhms
+K
+F https://mouser.componentsearchengine.com/Datasheets/1/MSS1583-104KEB.pdf
+$ENDCMP
+#
+#End Doc Library
